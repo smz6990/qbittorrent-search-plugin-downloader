@@ -1,0 +1,17 @@
+[project]
+name = "qbittorrent-search-plugin-downloader"
+version = "0.1.0"
+description = "A script to download all qBittorrent search engine plugins and prepare them for installation."
+readme = "README.md"
+authors = [
+    { name = "Saleh Mohammadzadeh", email = "saleh.mohammadzadeh@gmail.com" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "httpx>=0.28.1",
+    "lxml>=6.0.0",
+    "ptpython>=3.0.30",
+    "tqdm>=4.67.1",
+]
