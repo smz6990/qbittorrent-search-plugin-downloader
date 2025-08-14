@@ -33,7 +33,7 @@ You can then install these plugins in qBittorrent using the
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/yourusername/qbittorrent-search-plugin-downloader.git
+   git clone https://github.com/smz6990/qbittorrent-search-plugin-downloader.git
    cd qbittorrent-search-plugin-downloader
    ```
 
